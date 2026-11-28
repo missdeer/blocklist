@@ -1,7 +1,7 @@
 # AdguardTracking
 #
 # Converted from https://cdn.jsdelivr.net/gh/AdguardTeam/FiltersRegistry@master/filters/filter_3_Spyware/filter.txt
-# Updated at Fri, 27 Nov 2026 13:44:01 UTC
+# Updated at Sat, 28 Nov 2026 12:52:39 UTC
 #
 
 0.0.0.0 0.avmarket.rs
@@ -377765,6 +377765,7 @@
 0.0.0.0 materialparcel.com
 0.0.0.0 mateti.net
 0.0.0.0 matheranalytics.com
+0.0.0.0 mathrevolt.com
 0.0.0.0 mathtag.com
 0.0.0.0 mato.clanto.cloud
 0.0.0.0 mato.pruebasfondeo.com
@@ -379409,6 +379410,7 @@
 0.0.0.0 melodiousharmony.com
 0.0.0.0 melodioussymphony.com
 0.0.0.0 melodyglobe.com
+0.0.0.0 melodyivory.com
 0.0.0.0 meltmilk.com
 0.0.0.0 member.email.seasoned.co
 0.0.0.0 member.oewa.at
@@ -379503,6 +379505,7 @@
 0.0.0.0 messaging.ajo17apac.adls.adobevlab.com
 0.0.0.0 messenger.messenger.fcgov.com
 0.0.0.0 messmonster.com
+0.0.0.0 messrod.com
 0.0.0.0 messyoranges.com
 0.0.0.0 mesure.ad-works.fr
 0.0.0.0 mesure.chaussuresduchateau.com
@@ -393121,6 +393124,7 @@
 0.0.0.0 pitmanmusic.com
 0.0.0.0 piu.alldent-zahnzentrum-bremen.de
 0.0.0.0 pivimc.unitrailer.pl
+0.0.0.0 pivotfresh.com
 0.0.0.0 piwik.agglo-larochelle.fr
 0.0.0.0 piwik.astiga.com
 0.0.0.0 piwik.bistum-essen.de
@@ -446755,6 +446759,7 @@
 0.0.0.0 users.51.la
 0.0.0.0 users.vesrox.com
 0.0.0.0 users.vidy.st
+0.0.0.0 usersays.com
 0.0.0.0 usersglobalid3.click.s11.sfmc-osl.com
 0.0.0.0 usersid3.click.s11.sfmc-osl.com
 0.0.0.0 usertrack.appcpi.net

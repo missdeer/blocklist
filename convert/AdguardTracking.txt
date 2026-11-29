@@ -1,7 +1,7 @@
 # AdguardTracking
 #
 # Converted from https://cdn.jsdelivr.net/gh/AdguardTeam/FiltersRegistry@master/filters/filter_3_Spyware/filter.txt
-# Updated at Sat, 28 Nov 2026 12:52:39 UTC
+# Updated at Sun, 29 Nov 2026 13:13:12 UTC
 #
 
 0.0.0.0 0.avmarket.rs
@@ -385379,6 +385379,7 @@
 0.0.0.0 mysunwest.fmservice.com
 0.0.0.0 mythad.com
 0.0.0.0 mythtracker.com
+0.0.0.0 mythweaver.net
 0.0.0.0 mytictac.com
 0.0.0.0 mytop.live.vkvideo.ru
 0.0.0.0 mytopf.com
@@ -386453,6 +386454,7 @@
 0.0.0.0 noacqq.joamom.co.kr
 0.0.0.0 noblecables.com
 0.0.0.0 noblefellow.com
+0.0.0.0 nobleflash.com
 0.0.0.0 nocodelytics.com
 0.0.0.0 nocvob.yellohvillage.fr
 0.0.0.0 nod.caracda.de
@@ -392771,6 +392773,7 @@
 0.0.0.0 pelvt.clearchoice.com
 0.0.0.0 pemskb.unitedcinemas.jp
 0.0.0.0 pen.pendoring.co.za
+0.0.0.0 penbuzz.com
 0.0.0.0 pendo-data-prod.box.com
 0.0.0.0 pengeskabe.jcp.dk
 0.0.0.0 penguin.craftpeak.io
@@ -436826,6 +436829,7 @@
 0.0.0.0 tenaciousd.zeeprime.com.br
 0.0.0.0 tenant-content.apm.appfolio-analytics.com
 0.0.0.0 tendertest.com
+0.0.0.0 tenfashions.com
 0.0.0.0 tengbt.healthhelper.kr
 0.0.0.0 tenhourweek.com
 0.0.0.0 tenilstats.turner.com
@@ -454721,6 +454725,7 @@
 0.0.0.0 youanonymous.com
 0.0.0.0 youborafds01.com
 0.0.0.0 youcandrawanything.com
+0.0.0.0 yougamma.com
 0.0.0.0 youguess.stdseek.com
 0.0.0.0 your.choq.com
 0.0.0.0 your.maas.ptvgroup.com

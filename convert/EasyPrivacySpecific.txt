@@ -1,7 +1,7 @@
 # EasyPrivacySpecific
 #
 # Converted from https://cdn.jsdelivr.net/gh/easylist/easylist@master/easyprivacy/easyprivacy_specific.txt
-# Updated at Mon, 30 Nov 2026 15:12:41 UTC
+# Updated at Tue, 01 Dec 2026 22:28:23 UTC
 #
 
 0.0.0.0 1rer.hummel.net
@@ -928,6 +928,7 @@
 0.0.0.0 tracking.shopstyle.com
 0.0.0.0 tracking.unrealengine.com
 0.0.0.0 tracking.wallapop.com
+0.0.0.0 tracking.wellhub.com
 0.0.0.0 trackr.vivenu.com
 0.0.0.0 trafficid.brandwell.ai
 0.0.0.0 trc-events.taboola.com

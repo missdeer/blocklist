@@ -1,7 +1,7 @@
 # AdguardMobileSpyware
 #
 # Converted from https://cdn.jsdelivr.net/gh/AdguardTeam/AdguardFilters@master/SpywareFilter/sections/mobile.txt
-# Updated at Tue, 01 Dec 2026 22:28:23 UTC
+# Updated at Thu, 03 Dec 2026 03:40:35 UTC
 #
 
 0.0.0.0 4seeresults.com
@@ -356,7 +356,6 @@
 0.0.0.0 ec.adadapted.com
 0.0.0.0 edith-seb.xiaohongshu.com
 0.0.0.0 edmanalytics.pandahall.com
-0.0.0.0 elephantdata.net
 0.0.0.0 engagelab.cc
 0.0.0.0 esa-reg-eup.myoppo.com
 0.0.0.0 etl.tindersparks.com
@@ -494,7 +493,6 @@
 0.0.0.0 installtracker.com
 0.0.0.0 installtracker.unityads.unity3d.com
 0.0.0.0 int.akisinn.info
-0.0.0.0 int.akisinn.me
 0.0.0.0 int.akisinn.site
 0.0.0.0 int.dewrain.life
 0.0.0.0 int.dewrain.site
@@ -503,7 +501,6 @@
 0.0.0.0 int.vaicore.store
 0.0.0.0 int.vaicore.xyz
 0.0.0.0 int.vlancaa.fun
-0.0.0.0 int.vlancaa.site
 0.0.0.0 intlsucus.ucweb.com
 0.0.0.0 ios.bugly.qq.com
 0.0.0.0 iot-eu-logser.realme.com
@@ -546,9 +543,7 @@
 0.0.0.0 log.appbundledownload.com
 0.0.0.0 log.avlyun.com
 0.0.0.0 log.avlyun.sec.intl.miui.com
-0.0.0.0 log.bloodsugars.live
 0.0.0.0 log.calomeal.com
-0.0.0.0 log.cleandesigner.live
 0.0.0.0 log.cleanertoolboxonline.live
 0.0.0.0 log.cleanerwish.live
 0.0.0.0 log.cleansweepplu.com
@@ -588,7 +583,6 @@
 0.0.0.0 log.smartclearpro.com
 0.0.0.0 log.snow.me
 0.0.0.0 log.stickflow.xyz
-0.0.0.0 log.suddenclean.com
 0.0.0.0 log.sweepycleanplus.com
 0.0.0.0 log.talkie-ai.com
 0.0.0.0 log.tiktokv.com
@@ -683,7 +677,6 @@
 0.0.0.0 mob2.bpt.apprevork.com
 0.0.0.0 mob2.cactus-bp.com
 0.0.0.0 mob2.healthapplines.com
-0.0.0.0 mob2.healthtrackergroup.com
 0.0.0.0 mob2.musicgostudio.com
 0.0.0.0 mob2.mymusic2025.com
 0.0.0.0 mob2.welltastic-app.com
@@ -717,7 +710,6 @@
 0.0.0.0 msg.simeji.me
 0.0.0.0 msg.umengcloud.com
 0.0.0.0 msga.cupid.iqiyi.com
-0.0.0.0 mssdk-boot.cpacutapi.com
 0.0.0.0 mssdk-va.byteoversea.com
 0.0.0.0 mssdk.capcutapi.us
 0.0.0.0 mtrace.qq.com
@@ -860,10 +852,8 @@
 0.0.0.0 sdk-services.appsflyer.com
 0.0.0.0 sdk.appsflyer.com
 0.0.0.0 sdk.out.usbla.net
-0.0.0.0 sdk.stats-locations.com
 0.0.0.0 sdkconfig.ad.intl.xiaomi.com
 0.0.0.0 sdkconfig.ad.xiaomi.com
-0.0.0.0 sdks.stats-locations.com
 0.0.0.0 seller-log-collector.shopee
 0.0.0.0 sensor.aqhg.online
 0.0.0.0 sensor.emolm.com
@@ -877,7 +867,6 @@
 0.0.0.0 sf16-static.i18n-pglstatp.com
 0.0.0.0 sf16-telemetry-proxy-oci.tiktokcdn-us.com
 0.0.0.0 sg-public-data-api.hoyoverse.com
-0.0.0.0 sg.log.ulivetv.net
 0.0.0.0 sg01.rayjump.com
 0.0.0.0 sia.internet.apps.samsung.com
 0.0.0.0 skadsdk.appsflyersdk.com
@@ -891,7 +880,6 @@
 0.0.0.0 sq.requestads.com
 0.0.0.0 stat-analytics.mediavitrina.ru
 0.0.0.0 stat-in.dc.oppomobile.com
-0.0.0.0 stat.apfgexfusion.com
 0.0.0.0 stat.dp.vocalbeats.com
 0.0.0.0 stat.duokanbox.com
 0.0.0.0 stat.gspaceteam.com
@@ -1017,8 +1005,6 @@
 0.0.0.0 tracker.srta.spectrum.com
 0.0.0.0 tracker.str-nrg.com
 0.0.0.0 tracker.tianmu.mobi
-0.0.0.0 tracker.ulivetv.net
-0.0.0.0 trackernew.ulivetv.net
 0.0.0.0 trackers.fubo.tv
 0.0.0.0 trackersdk.bdash-cloud.com
 0.0.0.0 trackersimulator.org
@@ -1084,7 +1070,6 @@
 0.0.0.0 usage.influxdata.com
 0.0.0.0 usdiagnosis.icocofun.com
 0.0.0.0 use-cr.svr-algorix.com
-0.0.0.0 use-trk.monetune.com
 0.0.0.0 user-signals.production-public.tubi.io
 0.0.0.0 userreporting.cloud.unity3d.com
 0.0.0.0 usertrack.appcpi.net

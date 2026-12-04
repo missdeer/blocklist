@@ -1,7 +1,7 @@
 # AdguardTracking
 #
 # Converted from https://cdn.jsdelivr.net/gh/AdguardTeam/FiltersRegistry@master/filters/filter_3_Spyware/filter.txt
-# Updated at Thu, 03 Dec 2026 03:40:39 UTC
+# Updated at Fri, 04 Dec 2026 05:06:50 UTC
 #
 
 0.0.0.0 0.avmarket.rs
@@ -43840,6 +43840,7 @@
 0.0.0.0 co8386c3.eulerian.io
 0.0.0.0 co932.coloradopolitics.com
 0.0.0.0 coachingalerts.com
+0.0.0.0 coachingprep.com
 0.0.0.0 coalkitchen.com
 0.0.0.0 coalmerchants.com
 0.0.0.0 coastersim.com
@@ -53544,6 +53545,7 @@
 0.0.0.0 denpjz.jamesedition.com
 0.0.0.0 denpne.modelones.com
 0.0.0.0 dental.nightanddayemergencydentist-acton.co.uk
+0.0.0.0 dentrib.com
 0.0.0.0 deofridge-ss.primeshopers.com
 0.0.0.0 dep-x.com
 0.0.0.0 dep.ga4.life
@@ -54392,8 +54394,6 @@
 0.0.0.0 dmlrb.dmvhomeelevators.com
 0.0.0.0 dmlwvk.sunmaster.co.uk
 0.0.0.0 dmm.drmarcelomarciano.com
-0.0.0.0 dmp-ai.ru
-0.0.0.0 dmp-one.ru
 0.0.0.0 dmp.citiservi.es
 0.0.0.0 dmp.eland-tech.com
 0.0.0.0 dmp.one
@@ -54487,6 +54487,7 @@
 0.0.0.0 docyjy.ryderwear.com
 0.0.0.0 dodgebugs.com
 0.0.0.0 dodrryvg.octopusenergy.co.jp
+0.0.0.0 doeeyeddear.com
 0.0.0.0 dofca.thebeardstruggle.com
 0.0.0.0 dog.christinamoore.us
 0.0.0.0 dog.justsketch.me
@@ -405219,7 +405220,6 @@
 0.0.0.0 logs.gaana.com
 0.0.0.0 logs.getfiddler.com
 0.0.0.0 logs.gshopper.com
-0.0.0.0 logs.insight.rapid7.com
 0.0.0.0 logs.ironsrc.mobi
 0.0.0.0 logs.juspay.in
 0.0.0.0 logs.magic-stickers.com
@@ -417343,6 +417343,7 @@
 0.0.0.0 mochibot.com
 0.0.0.0 mockmaprcommunications.store
 0.0.0.0 mod.leftnewsex.com
+0.0.0.0 model-api.learnings.ai
 0.0.0.0 model1.hedgeye.com
 0.0.0.0 model2.hedgeye.com
 0.0.0.0 models.blackafrican.co.za
@@ -419660,6 +419661,7 @@
 0.0.0.0 nmetrics.virginmoney.com.au
 0.0.0.0 nmf.thegoodbroker.co.nz
 0.0.0.0 nmfues.1800baskets.com
+0.0.0.0 nmgassets.com
 0.0.0.0 nmhbrfax.charlesbstrahan.com
 0.0.0.0 nmhoj.tubbytodd.com
 0.0.0.0 nmiodk.promiflash.de
@@ -420608,6 +420610,7 @@
 0.0.0.0 obscenesidewalk.com
 0.0.0.0 obscure.stomp-nutrition.com
 0.0.0.0 obscurespace.com
+0.0.0.0 observability.x5.ru
 0.0.0.0 observare.de
 0.0.0.0 observerapp.com
 0.0.0.0 observus.makemypatch.com
@@ -426507,6 +426510,7 @@
 0.0.0.0 pixel-conversion.apps.seabroadnet.com
 0.0.0.0 pixel-frontend.avito.ru
 0.0.0.0 pixel-img.com
+0.0.0.0 pixel-pinger.aistrm.net
 0.0.0.0 pixel-static.spotify.com
 0.0.0.0 pixel.1und1.de
 0.0.0.0 pixel.4pcdn.de
@@ -428478,6 +428482,7 @@
 0.0.0.0 pushd-android-logs.s3.amazonaws.com
 0.0.0.0 pushd.netky.tech
 0.0.0.0 putdo.kineon.io
+0.0.0.0 pv-track.pxtrkapp.com
 0.0.0.0 pv-track.venatus.com
 0.0.0.0 pv.datacaciques.com
 0.0.0.0 pv.hd.sohu.com

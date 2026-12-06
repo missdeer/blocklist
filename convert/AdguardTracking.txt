@@ -1,7 +1,7 @@
 # AdguardTracking
 #
 # Converted from https://cdn.jsdelivr.net/gh/AdguardTeam/FiltersRegistry@master/filters/filter_3_Spyware/filter.txt
-# Updated at Sat, 05 Dec 2026 13:12:14 UTC
+# Updated at Sun, 06 Dec 2026 13:15:48 UTC
 #
 
 0.0.0.0 0.avmarket.rs
@@ -45263,6 +45263,7 @@
 0.0.0.0 countercentral.com
 0.0.0.0 countercity.de
 0.0.0.0 countercity.net
+0.0.0.0 countercommon.com
 0.0.0.0 countergeo.com
 0.0.0.0 counterland.com
 0.0.0.0 counterlevel.de
@@ -47338,6 +47339,7 @@
 0.0.0.0 daraz.com
 0.0.0.0 darkartsyoga.com
 0.0.0.0 darki.sokolovelaw.com
+0.0.0.0 darklinear.net
 0.0.0.0 darngavel.com
 0.0.0.0 darnuid.netflix.com
 0.0.0.0 das.deepsnitch.ai
@@ -53090,6 +53092,7 @@
 0.0.0.0 dataflow.hk.dk
 0.0.0.0 dataflow.mdrncapital.com
 0.0.0.0 dataga.diviandtamarijnaruba.com
+0.0.0.0 datagrapes.com
 0.0.0.0 datagtm.apostou.bet.br
 0.0.0.0 datahighway-web.fancode.com
 0.0.0.0 datahossistore.hossishop.com
@@ -54671,6 +54674,7 @@
 0.0.0.0 dra.dragonwash.ro
 0.0.0.0 dragate-in-dc.heytapmobile.com
 0.0.0.0 dragate.dc.oppomobile.com
+0.0.0.0 dragcal.com
 0.0.0.0 dragon.codemakes.art
 0.0.0.0 dragon.ecoshop.ee
 0.0.0.0 dragon.sh2.com
@@ -465237,6 +465241,7 @@
 0.0.0.0 stats.bigsim.de
 0.0.0.0 stats.bildconnect.de
 0.0.0.0 stats.bimbase.nl
+0.0.0.0 stats.bingr.one
 0.0.0.0 stats.birdhaus.store
 0.0.0.0 stats.bjs.com
 0.0.0.0 stats.blackbird-automotive.com
@@ -489079,6 +489084,7 @@
 0.0.0.0 wst.brunabiscalchini.com.br
 0.0.0.0 wstat.ozon.ru
 0.0.0.0 wstats.ageverif.com
+0.0.0.0 wstats.cyou
 0.0.0.0 wstfad.hausgold.de
 0.0.0.0 wstwkdxi.legehimlen.dk
 0.0.0.0 wsuqzu.armani.com

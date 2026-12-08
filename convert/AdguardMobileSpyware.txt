@@ -1,7 +1,7 @@
 # AdguardMobileSpyware
 #
 # Converted from https://cdn.jsdelivr.net/gh/AdguardTeam/AdguardFilters@master/SpywareFilter/sections/mobile.txt
-# Updated at Mon, 07 Dec 2026 15:01:51 UTC
+# Updated at Tue, 08 Dec 2026 15:24:04 UTC
 #
 
 0.0.0.0 4seeresults.com
@@ -205,6 +205,7 @@
 0.0.0.0 bdtelemetry.amazon
 0.0.0.0 beacon-api.aliyuncs.com
 0.0.0.0 beacon.carfax.com
+0.0.0.0 beacon.logging.zozo.com
 0.0.0.0 beacon.qq.com
 0.0.0.0 beacon.shazam.com
 0.0.0.0 beacon.ztgame.com
@@ -641,6 +642,7 @@
 0.0.0.0 lw-c-log.lastwarapp.net
 0.0.0.0 m.vpadn.com
 0.0.0.0 mab-mob2.websearchapp.com
+0.0.0.0 matk.temu.com
 0.0.0.0 matomo.podslink.net
 0.0.0.0 mazu.sec.miui.com
 0.0.0.0 mcs-va.tiktokv.com

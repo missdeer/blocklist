@@ -1,7 +1,7 @@
 # AdguardTracking
 #
 # Converted from https://cdn.jsdelivr.net/gh/AdguardTeam/FiltersRegistry@master/filters/filter_3_Spyware/filter.txt
-# Updated at Tue, 08 Dec 2026 15:24:05 UTC
+# Updated at Wed, 09 Dec 2026 17:48:44 UTC
 #
 
 0.0.0.0 0.avmarket.rs
@@ -33787,7 +33787,6 @@
 0.0.0.0 beacon.gutefrage.net
 0.0.0.0 beacon.itmedia.jp
 0.0.0.0 beacon.kmi-us.com
-0.0.0.0 beacon.logging.zozo.com
 0.0.0.0 beacon.lycos.com
 0.0.0.0 beacon.nc-net.or.jp
 0.0.0.0 beacon.necotracks.jp
@@ -54771,6 +54770,7 @@
 0.0.0.0 dm.danessamyricksbeauty.eu
 0.0.0.0 dm.dm.iconicinfluencers.com
 0.0.0.0 dm.pstatp.com
+0.0.0.0 dm.slim01.jp
 0.0.0.0 dm.smasfleet.jp
 0.0.0.0 dm.smfl.jp
 0.0.0.0 dm.syntelli.com
@@ -405192,6 +405192,7 @@
 0.0.0.0 fishersfinds.com
 0.0.0.0 fishhoo.com
 0.0.0.0 fishing.bucketbro.com.au
+0.0.0.0 fishingheart.com
 0.0.0.0 fishingrodsgalore.com
 0.0.0.0 fishspies.com
 0.0.0.0 fit.bedrijfsfitnessnederland.nl
@@ -417232,11 +417233,13 @@
 0.0.0.0 hostmaster.undiaenlausj.com
 0.0.0.0 hot-count.com
 0.0.0.0 hotel-marketing.hrs.com
+0.0.0.0 hotelcloset.com
 0.0.0.0 hotjar.com
 0.0.0.0 hotjar.io
 0.0.0.0 hotlog.ru
 0.0.0.0 hotpotato.karmawellnesskitchen.com
 0.0.0.0 hotrank.com.tw
+0.0.0.0 houseahoy.com
 0.0.0.0 houseandgarden.e.aremedia.com.au
 0.0.0.0 housewheels.com
 0.0.0.0 houston.advgo.net
@@ -418035,6 +418038,7 @@
 0.0.0.0 igtgh.rejuvia.co
 0.0.0.0 igtuh.nosignalloss.com
 0.0.0.0 iguana.delbaoliveira.com
+0.0.0.0 iguanaowners.com
 0.0.0.0 iguazu.doordash.com
 0.0.0.0 igvjd.cousinssubs.com
 0.0.0.0 igxqyi.iese.edu
@@ -423087,6 +423091,7 @@
 0.0.0.0 landingtelecentro.mkt.telecentro.com.ar
 0.0.0.0 landkarts.com
 0.0.0.0 landlordspy.com
+0.0.0.0 landsizes.com
 0.0.0.0 landsnail.brownfield.dev
 0.0.0.0 landsnail.garasjeport1.no
 0.0.0.0 landsnail.motin.eu
@@ -434072,6 +434077,7 @@
 0.0.0.0 logging.h3z.jp
 0.0.0.0 logging.prefixbox.com
 0.0.0.0 logging.pw.adn.cloud
+0.0.0.0 logging.zozo.com
 0.0.0.0 loggly.cheatsheet.com
 0.0.0.0 loggychops.paulsmith.site
 0.0.0.0 logicalminds.net
@@ -494954,6 +494960,7 @@
 0.0.0.0 stats.ekomenyong.com
 0.0.0.0 stats.elcrucerista.es
 0.0.0.0 stats.elementary.io
+0.0.0.0 stats.eliasruiz.com
 0.0.0.0 stats.eliteclng.com
 0.0.0.0 stats.eliveshop.de
 0.0.0.0 stats.elixir-lang.org
@@ -498451,6 +498458,7 @@
 0.0.0.0 t.freestore.ai
 0.0.0.0 t.friars.com
 0.0.0.0 t.frtyi.com
+0.0.0.0 t.fullres.net
 0.0.0.0 t.futuregolf.com
 0.0.0.0 t.futuregolf.com.au
 0.0.0.0 t.fuzeon.com

@@ -1,7 +1,7 @@
 # AdguardMobileAds
 #
 # Converted from https://cdn.jsdelivr.net/gh/AdguardTeam/FiltersRegistry@master/filters/filter_11_Mobile/filter.txt
-# Updated at Wed, 09 Dec 2026 17:48:42 UTC
+# Updated at Thu, 10 Dec 2026 19:29:54 UTC
 #
 
 0.0.0.0 023hysj.com
@@ -700,6 +700,7 @@
 0.0.0.0 opt8.co
 0.0.0.0 os.scmpacdn.com
 0.0.0.0 other.appcpi.net
+0.0.0.0 otidapi.com
 0.0.0.0 outbrainimg.com
 0.0.0.0 p-behacdn.ksmobile.net
 0.0.0.0 p1-lm.adukwai.com

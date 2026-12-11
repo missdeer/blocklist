@@ -1,7 +1,7 @@
 # EasyPrivacy3rdParty
 #
 # Converted from https://cdn.jsdelivr.net/gh/easylist/easylist@master/easyprivacy/easyprivacy_thirdparty.txt
-# Updated at Thu, 10 Dec 2026 19:29:54 UTC
+# Updated at Fri, 11 Dec 2026 20:42:57 UTC
 #
 
 0.0.0.0 100widgets.com
@@ -1143,6 +1143,7 @@
 0.0.0.0 pixel.anyclip.com
 0.0.0.0 pixel.archipro.co.nz
 0.0.0.0 pixel.blivenyc.com
+0.0.0.0 pixel.blokid.com
 0.0.0.0 pixel.byspotify.com
 0.0.0.0 pixel.condenastdigital.com
 0.0.0.0 pixel.dashfi.dev
@@ -1584,6 +1585,7 @@
 0.0.0.0 track.adzeb.com
 0.0.0.0 track.aimroas.com
 0.0.0.0 track.atgstores.com
+0.0.0.0 track.aws.vaudit.com
 0.0.0.0 track.bannedcelebs.com
 0.0.0.0 track.bomiv.com
 0.0.0.0 track.btdmp.com

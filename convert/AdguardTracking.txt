@@ -1,7 +1,7 @@
 # AdguardTracking
 #
 # Converted from https://cdn.jsdelivr.net/gh/AdguardTeam/FiltersRegistry@master/filters/filter_3_Spyware/filter.txt
-# Updated at Fri, 11 Dec 2026 20:42:59 UTC
+# Updated at Sat, 12 Dec 2026 19:29:08 UTC
 #
 
 0.0.0.0 0.avmarket.rs
@@ -28567,6 +28567,7 @@
 0.0.0.0 analytics.churnzero.net
 0.0.0.0 analytics.cibc.com
 0.0.0.0 analytics.cibcrewards.com
+0.0.0.0 analytics.cinecat.eu
 0.0.0.0 analytics.cinematoday.jp
 0.0.0.0 analytics.cirroenergy.com
 0.0.0.0 analytics.cityskydive.nl
@@ -33952,6 +33953,7 @@
 0.0.0.0 bestill.help.no
 0.0.0.0 bestpriceonly.com
 0.0.0.0 bestshoesboot.com
+0.0.0.0 bestspoil.com
 0.0.0.0 bestsportsbra.com
 0.0.0.0 besucher.nona.de
 0.0.0.0 besucherzaehler-counter.de
@@ -55086,6 +55088,7 @@
 0.0.0.0 dragonfly.jala-one.com
 0.0.0.0 dragontamer.net
 0.0.0.0 drainpaste.com
+0.0.0.0 dramajib.com
 0.0.0.0 dramaticdirection.com
 0.0.0.0 drcnmb.liveoficial.com.br
 0.0.0.0 dre.dreamkue.com
@@ -403383,6 +403386,7 @@
 0.0.0.0 events.donerstopbeeston.co.uk
 0.0.0.0 events.dot-st.com
 0.0.0.0 events.drogariaveracruz.com.br
+0.0.0.0 events.easyterra.com
 0.0.0.0 events.edaville.com
 0.0.0.0 events.elliemae.com
 0.0.0.0 events.email.mandirikartukredit.com
@@ -403818,6 +403822,7 @@
 0.0.0.0 experiences.cibc.com
 0.0.0.0 experiences.simplii.com
 0.0.0.0 experiment.pixverse.ai
+0.0.0.0 expertfang.com
 0.0.0.0 experts.cutter.com
 0.0.0.0 explore-dev.agilent.com
 0.0.0.0 explore-ft.agilent.com
@@ -446577,6 +446582,7 @@
 0.0.0.0 moon.lunasandals.com
 0.0.0.0 mooncrustpizza.com
 0.0.0.0 moondust.moonshinestory.com
+0.0.0.0 moonfeeling.com
 0.0.0.0 moonshine.nieucabinetdoors.com
 0.0.0.0 moorechirost.mywellnessoffer.com
 0.0.0.0 moorshoes.com
@@ -454431,6 +454437,7 @@
 0.0.0.0 papel.ingral.com.br
 0.0.0.0 papemz.rcwilley.com
 0.0.0.0 paperboy.e.bauermedia.co.nz
+0.0.0.0 paperjig.com
 0.0.0.0 papi.look.360.cn
 0.0.0.0 papia.zaifaonlineshop.infy.uk
 0.0.0.0 pappagallu.onefootball.com
@@ -455568,6 +455575,7 @@
 0.0.0.0 pingback.giphy.com
 0.0.0.0 pingback.sogou.com
 0.0.0.0 pingdom.net
+0.0.0.0 pingiris.com
 0.0.0.0 pingma.qq.com
 0.0.0.0 pingmeter.com
 0.0.0.0 pingomatic.com
@@ -455597,6 +455605,7 @@
 0.0.0.0 pipedream.wistia.com
 0.0.0.0 pipeline.rd.nl
 0.0.0.0 pipeline.sangemeel.shop
+0.0.0.0 pipeopal.com
 0.0.0.0 pippio.com
 0.0.0.0 pipsgain.com
 0.0.0.0 pipujp.titaneyeplus.com
@@ -456105,6 +456114,7 @@
 0.0.0.0 playerscache.com
 0.0.0.0 playfulriver.com
 0.0.0.0 playwarren.com
+0.0.0.0 plazabots.com
 0.0.0.0 plbcsd.vidaxl.se
 0.0.0.0 plbusiness.samsung.com
 0.0.0.0 plccnq.curadellascarpa.it
@@ -456125,6 +456135,7 @@
 0.0.0.0 plnhn.littlemindsatwork.in
 0.0.0.0 plnmf.lovebyemi.com
 0.0.0.0 plo.pearlinsurance.com
+0.0.0.0 plotbest.com
 0.0.0.0 plotparent.com
 0.0.0.0 plotrabbit.com
 0.0.0.0 plotzn.apmex.com
@@ -456961,6 +456972,7 @@
 0.0.0.0 prod.csr21.net.jumia.com.gh
 0.0.0.0 prod.eulerian.io
 0.0.0.0 prod.event.mwm-asset-manager.mwmwebapis.com
+0.0.0.0 prod.events.mwm-publishing-platform.mwmwebapis.com
 0.0.0.0 prod.fennec.atp.fox
 0.0.0.0 prod.happycustomer.io
 0.0.0.0 prod.lon3-prexcass-a8.net.mydays.de
@@ -511295,6 +511307,7 @@
 0.0.0.0 umami.mcpgood.com
 0.0.0.0 umami.mertwang.top
 0.0.0.0 umami.napoboczu.pl
+0.0.0.0 umami.reelix.ac
 0.0.0.0 umami.shiaqiang.cv
 0.0.0.0 umami.stayspiced.com
 0.0.0.0 umami.trackiq.com

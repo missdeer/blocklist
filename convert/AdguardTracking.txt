@@ -1,7 +1,7 @@
 # AdguardTracking
 #
 # Converted from https://cdn.jsdelivr.net/gh/AdguardTeam/FiltersRegistry@master/filters/filter_3_Spyware/filter.txt
-# Updated at Sat, 12 Dec 2026 19:29:08 UTC
+# Updated at Sun, 13 Dec 2026 18:58:34 UTC
 #
 
 0.0.0.0 0.avmarket.rs
@@ -405706,6 +405706,7 @@
 0.0.0.0 footprintdns.com
 0.0.0.0 footprintlive.com
 0.0.0.0 footwear.ubmfashion.com
+0.0.0.0 fopkit.com
 0.0.0.0 for-enum22.stape.dev
 0.0.0.0 forbes.realclearpolitics.com
 0.0.0.0 forcapi.naturesnestgoa.com
@@ -439971,6 +439972,7 @@
 0.0.0.0 mato.clanto.cloud
 0.0.0.0 mato.pruebasfondeo.com
 0.0.0.0 mato.rov.dufr.digital
+0.0.0.0 matomeantena.com
 0.0.0.0 matomo-elkwue.wbk-dev.de
 0.0.0.0 matomo-prod.cgorod.pw
 0.0.0.0 matomo-production-3e7d.up.railway.app
@@ -456279,6 +456281,7 @@
 0.0.0.0 podcast.e.adobe.com
 0.0.0.0 podname.com
 0.0.0.0 podph.mielleorganics.com
+0.0.0.0 podstudioapp.com
 0.0.0.0 poefd.bigbarker.com
 0.0.0.0 poemprompt.com
 0.0.0.0 poeqcj.stacyadams.com
@@ -457651,6 +457654,7 @@
 0.0.0.0 pumpedpurpose.com
 0.0.0.0 pumpkin.abine.com
 0.0.0.0 pumpkin.bellaandduke.com
+0.0.0.0 punabuse.com
 0.0.0.0 puncherr.com
 0.0.0.0 punk.strangereaction.com
 0.0.0.0 puntosadoc.comunicaciones.puntosadoc.com
@@ -458434,6 +458438,7 @@
 0.0.0.0 quality.sonapro.de
 0.0.0.0 quant.jp
 0.0.0.0 quantcount.com
+0.0.0.0 quantifygolf.com
 0.0.0.0 quantum.newlindisability.com
 0.0.0.0 quantumdex.io
 0.0.0.0 quantumlagoon.com
@@ -458929,6 +458934,7 @@
 0.0.0.0 readingguilt.com
 0.0.0.0 readnotify.com
 0.0.0.0 readourminds.com
+0.0.0.0 readthisweb.com
 0.0.0.0 ready.capitalbankgroup.com
 0.0.0.0 ready.curriculumassociates.com
 0.0.0.0 readymoon.com
@@ -462279,6 +462285,7 @@
 0.0.0.0 sailthrulink.si.com
 0.0.0.0 sailthruredirect.icetrends.com
 0.0.0.0 saimon.nordesignsolution.com
+0.0.0.0 saintlytones.com
 0.0.0.0 sajari.com
 0.0.0.0 sajeb.ownabode.com
 0.0.0.0 sajma.sokolovelaw.com
@@ -494873,6 +494880,7 @@
 0.0.0.0 stats.crosshair.dev
 0.0.0.0 stats.cruisingpower.com
 0.0.0.0 stats.crunchtime.fun
+0.0.0.0 stats.crustat.com
 0.0.0.0 stats.crypdit.com
 0.0.0.0 stats.cuddlers.co.za
 0.0.0.0 stats.curd.io

@@ -1,7 +1,7 @@
 # AdguardTracking
 #
 # Converted from https://cdn.jsdelivr.net/gh/AdguardTeam/FiltersRegistry@master/filters/filter_3_Spyware/filter.txt
-# Updated at Wed, 16 Dec 2026 00:12:41 UTC
+# Updated at Wed, 16 Dec 2026 15:17:11 UTC
 #
 
 0.0.0.0 0.avmarket.rs
@@ -27460,6 +27460,7 @@
 0.0.0.0 aghtag.tech
 0.0.0.0 agi-static.indiatimes.com
 0.0.0.0 agileformer.com
+0.0.0.0 agilesrv.com
 0.0.0.0 agility.cartoonnetwork.com
 0.0.0.0 agility.cnn.com
 0.0.0.0 agility.cnvrm.com
@@ -29047,6 +29048,7 @@
 0.0.0.0 analytics.fs-bdash.com
 0.0.0.0 analytics.fukugyo.app
 0.0.0.0 analytics.fukusatogama33.com
+0.0.0.0 analytics.funsites.app
 0.0.0.0 analytics.futuro360.com
 0.0.0.0 analytics.fxonlinebanking.com
 0.0.0.0 analytics.gamefinity.io
@@ -435128,6 +435130,7 @@
 0.0.0.0 lattuga.fuocus.org
 0.0.0.0 laudle.sonatural.co.kr
 0.0.0.0 laughcloth.com
+0.0.0.0 laughingboot.net
 0.0.0.0 launch-analytics-plugin.launchpotato.com
 0.0.0.0 launch.insightsc3m.com
 0.0.0.0 launch.turnsignal.io
@@ -435622,6 +435625,7 @@
 0.0.0.0 lift.fasterfitness.com
 0.0.0.0 liftedknowledge.com
 0.0.0.0 light.analytics.memail.com
+0.0.0.0 lightdiner.com
 0.0.0.0 lighteatery.com
 0.0.0.0 lightenafterthought.com
 0.0.0.0 lighterthinnerstronger.fiber-line.com

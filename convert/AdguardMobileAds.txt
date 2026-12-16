@@ -1,7 +1,7 @@
 # AdguardMobileAds
 #
 # Converted from https://cdn.jsdelivr.net/gh/AdguardTeam/FiltersRegistry@master/filters/filter_11_Mobile/filter.txt
-# Updated at Mon, 14 Dec 2026 20:41:35 UTC
+# Updated at Wed, 16 Dec 2026 00:12:40 UTC
 #
 
 0.0.0.0 023hysj.com
@@ -744,6 +744,7 @@
 0.0.0.0 prod.cm.publishers.advertising.a2z.com
 0.0.0.0 projecta-common-1258344701.file.myqcloud.com
 0.0.0.0 promo-images.ttpsdk.info
+0.0.0.0 promo.psvgamestudio.com
 0.0.0.0 promoted.sndcdn.com
 0.0.0.0 promoted.soundcloud.com
 0.0.0.0 promotion-en.xmeye.net

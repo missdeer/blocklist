@@ -1,7 +1,7 @@
 # AdguardMobileSpyware
 #
 # Converted from https://cdn.jsdelivr.net/gh/AdguardTeam/AdguardFilters@master/SpywareFilter/sections/mobile.txt
-# Updated at Wed, 16 Dec 2026 15:17:09 UTC
+# Updated at Thu, 17 Dec 2026 10:53:57 UTC
 #
 
 0.0.0.0 4seeresults.com
@@ -337,6 +337,7 @@
 0.0.0.0 dm.pstatp.com
 0.0.0.0 dns-clientinfo.cbsivideo.com
 0.0.0.0 do-not-tracker.org
+0.0.0.0 dp-collect.elementagames.com
 0.0.0.0 dragate-in-dc.heytapmobile.com
 0.0.0.0 dragate.dc.oppomobile.com
 0.0.0.0 dsg.sc.omtrdc.net
@@ -415,6 +416,7 @@
 0.0.0.0 eventsv2balanced.malpagames.com
 0.0.0.0 eviltracker.net
 0.0.0.0 evt.mxplay.com
+0.0.0.0 evt.red-conversion.com
 0.0.0.0 experiment.pixverse.ai
 0.0.0.0 fcm-collect-api.alyac.com
 0.0.0.0 federatedcompute-pa.googleapis.com
@@ -554,6 +556,7 @@
 0.0.0.0 log.down61.com
 0.0.0.0 log.dramaboxdb.com
 0.0.0.0 log.easy39.com
+0.0.0.0 log.elementagames.com
 0.0.0.0 log.espn.com
 0.0.0.0 log.estand.jp
 0.0.0.0 log.eufylife.com

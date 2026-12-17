@@ -1,7 +1,7 @@
 # AdguardTracking
 #
 # Converted from https://cdn.jsdelivr.net/gh/AdguardTeam/FiltersRegistry@master/filters/filter_3_Spyware/filter.txt
-# Updated at Wed, 16 Dec 2026 15:17:11 UTC
+# Updated at Thu, 17 Dec 2026 10:53:57 UTC
 #
 
 0.0.0.0 0.avmarket.rs
@@ -55872,6 +55872,7 @@
 0.0.0.0 downloads.coface.com
 0.0.0.0 downloads.mcgladrey.com
 0.0.0.0 downpayment.fernsby.com
+0.0.0.0 dp-collect.elementagames.com
 0.0.0.0 dp.casa.it
 0.0.0.0 dp.idealista-assicurazioni.it
 0.0.0.0 dp.idealista.com
@@ -415536,6 +415537,7 @@
 0.0.0.0 evt.ilovepdf.com
 0.0.0.0 evt.mrandmrssmith.com
 0.0.0.0 evt.mxplay.com
+0.0.0.0 evt.red-conversion.com
 0.0.0.0 evtai.coegawear.com
 0.0.0.0 evthz.maisonmiru.com
 0.0.0.0 evts.ecocart.io
@@ -438386,6 +438388,7 @@
 0.0.0.0 linkjp.toryburch.jp
 0.0.0.0 linkmain.toryburch.com
 0.0.0.0 linkmb.calpers.ca.gov
+0.0.0.0 linkmil.com
 0.0.0.0 linkmktg.alm.com
 0.0.0.0 linkmktg.benefitspro.com
 0.0.0.0 linkmktg.clecenter.com
@@ -445925,6 +445928,7 @@
 0.0.0.0 log.dzen.ru
 0.0.0.0 log.easy39.com
 0.0.0.0 log.ecgh.dk
+0.0.0.0 log.elementagames.com
 0.0.0.0 log.enuri.com
 0.0.0.0 log.espn.com
 0.0.0.0 log.estand.jp
@@ -472643,6 +472647,7 @@
 0.0.0.0 realsrv.com
 0.0.0.0 realtime-logger.production-public.tubi.io
 0.0.0.0 realtime-profiling.datarize.ai
+0.0.0.0 realtime-signalr.roblox.com
 0.0.0.0 realtimeanalytics.yext.com
 0.0.0.0 realtimely.io
 0.0.0.0 realtors.eq.delwebb.com

@@ -1,7 +1,7 @@
 # AdguardMobileAds
 #
 # Converted from https://cdn.jsdelivr.net/gh/AdguardTeam/FiltersRegistry@master/filters/filter_11_Mobile/filter.txt
-# Updated at Thu, 17 Dec 2026 10:53:56 UTC
+# Updated at Fri, 18 Dec 2026 10:28:21 UTC
 #
 
 0.0.0.0 023hysj.com
@@ -271,6 +271,7 @@
 0.0.0.0 api.brs.intl.miui.com
 0.0.0.0 api.cloudmobi.net
 0.0.0.0 api.fusepowered.com
+0.0.0.0 api.haobird.site
 0.0.0.0 api.itpub.cloud
 0.0.0.0 api.kickoffo.site
 0.0.0.0 api.mediation.amberweather.com
@@ -612,6 +613,7 @@
 0.0.0.0 mediation.goog
 0.0.0.0 mediation.unity3d.com
 0.0.0.0 meendocash.com
+0.0.0.0 meta.rtb.hurelax.com
 0.0.0.0 metamx.com
 0.0.0.0 mgage.com
 0.0.0.0 mi.gdt.qq.com

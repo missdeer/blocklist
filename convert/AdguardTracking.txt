@@ -1,7 +1,7 @@
 # AdguardTracking
 #
 # Converted from https://cdn.jsdelivr.net/gh/AdguardTeam/FiltersRegistry@master/filters/filter_3_Spyware/filter.txt
-# Updated at Thu, 17 Dec 2026 10:53:57 UTC
+# Updated at Fri, 18 Dec 2026 10:28:23 UTC
 #
 
 0.0.0.0 0.avmarket.rs
@@ -459504,6 +459504,7 @@
 0.0.0.0 mindhs.mindwell.health
 0.0.0.0 mindmeister.kiuvix.com
 0.0.0.0 mindtake.com
+0.0.0.0 minedcoins.com
 0.0.0.0 mineinvoice.com
 0.0.0.0 minerva.devices.a2z.com
 0.0.0.0 minerva.healthcentral.com
@@ -460812,6 +460813,7 @@
 0.0.0.0 mukbom.paperlanternstore.com
 0.0.0.0 mule.caddyserver.com
 0.0.0.0 mule.pricelessai.com
+0.0.0.0 muleoutlaw.com
 0.0.0.0 munchkin.marketo.net
 0.0.0.0 mundanenail.com
 0.0.0.0 mundi.adamantys.com
@@ -472987,6 +472989,7 @@
 0.0.0.0 remote.natuli.happycustomer.io
 0.0.0.0 remote.orrdugulasellen.happycustomer.io
 0.0.0.0 remote.webspecmail.com
+0.0.0.0 remoterange.com
 0.0.0.0 remzba.maninstore.co.kr
 0.0.0.0 renata.bodydanceprogress.com
 0.0.0.0 rent.mgrc.com
@@ -474357,6 +474360,7 @@
 0.0.0.0 rtb.voltaxam.com
 0.0.0.0 rtbanalytics.com
 0.0.0.0 rtbscale.com
+0.0.0.0 rtbtrackie.com
 0.0.0.0 rtbuniverse.com
 0.0.0.0 rtc-logger-va.tiktokv.com
 0.0.0.0 rtc-logger.bytevcloud.com
@@ -516152,6 +516156,7 @@
 0.0.0.0 titomacia.net.anwalt.de
 0.0.0.0 tittendestages.net.anwalt.de
 0.0.0.0 tivan.naver.com
+0.0.0.0 tivan.video.yahoo.com
 0.0.0.0 tivipdd.buscamed.com
 0.0.0.0 tivixv.nutribullet.com
 0.0.0.0 tivwrr.everglades-edu.info
@@ -525107,6 +525112,7 @@
 0.0.0.0 trypurieasy-ss.whizahop.com
 0.0.0.0 tryrewave-ss.zavydeals.com
 0.0.0.0 trytitachef-ss.checkoutera.com
+0.0.0.0 tryvisitor.com
 0.0.0.0 tryzens-analytics.com
 0.0.0.0 ts-analysis.shoalter.com
 0.0.0.0 ts.abuvthepar.com
@@ -533601,6 +533607,7 @@
 0.0.0.0 wemqip.misli.com
 0.0.0.0 wemztu.cuirs-guignard.com
 0.0.0.0 weneor.europcar.co.nz
+0.0.0.0 wentasunder.com
 0.0.0.0 wepany.tripbeat.com
 0.0.0.0 wer.beauty-hall.gr
 0.0.0.0 wer.beautyhall.gr

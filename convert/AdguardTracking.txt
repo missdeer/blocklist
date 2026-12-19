@@ -1,7 +1,7 @@
 # AdguardTracking
 #
 # Converted from https://cdn.jsdelivr.net/gh/AdguardTeam/FiltersRegistry@master/filters/filter_3_Spyware/filter.txt
-# Updated at Fri, 18 Dec 2026 10:28:23 UTC
+# Updated at Sat, 19 Dec 2026 09:58:08 UTC
 #
 
 0.0.0.0 0.avmarket.rs
@@ -25410,6 +25410,7 @@
 0.0.0.0 ab.tienda.primemobiliario.com
 0.0.0.0 ab.vmevent.dk
 0.0.0.0 ab.vmmad.dk
+0.0.0.0 abbeybricks.com
 0.0.0.0 abbqns.gowabi.com
 0.0.0.0 abbserver.globalbookpublishing.com
 0.0.0.0 abc.3starcosmetics.com
@@ -34423,6 +34424,7 @@
 0.0.0.0 beam.remp.impresa.pt
 0.0.0.0 beam.remp.nv.ua
 0.0.0.0 beam.telegram.hr
+0.0.0.0 beamboons.com
 0.0.0.0 beamvolcano.com
 0.0.0.0 beancontrol.com
 0.0.0.0 beandelight.com
@@ -35183,6 +35185,7 @@
 0.0.0.0 blink.fra-01.braze.eu
 0.0.0.0 blink.willowmovies.com
 0.0.0.0 blisscalendar.com
+0.0.0.0 blissfulbackyard.com
 0.0.0.0 blissfulcrescendo.com
 0.0.0.0 blissfullagoon.com
 0.0.0.0 blitzcampaigns.com
@@ -44628,6 +44631,7 @@
 0.0.0.0 cloudpg.email.vimeo.com
 0.0.0.0 clouds.stapepeople.com
 0.0.0.0 cloudx.io
+0.0.0.0 clovehall.com
 0.0.0.0 clover.luckycharmgold.com
 0.0.0.0 cloverkeys.com
 0.0.0.0 cloverleaf.infor.com
@@ -418161,6 +418165,7 @@
 0.0.0.0 freshcounter.com
 0.0.0.0 freshlyhuman.com
 0.0.0.0 freshmarketer.com
+0.0.0.0 freshoutlook.net
 0.0.0.0 fresnel-events.vimeocdn.com
 0.0.0.0 frewf.roofersmatched.co.uk
 0.0.0.0 frfcgn.justfab.dk
@@ -428423,6 +428428,7 @@
 0.0.0.0 hera.rottne.com
 0.0.0.0 herbal.naturegreenbd.com
 0.0.0.0 heredomain.stape.dev
+0.0.0.0 hermes-api.learnings.ai
 0.0.0.0 hermes-api.net.mydays.de
 0.0.0.0 hermes.allo-media.net
 0.0.0.0 hermes.happycustomer.io
@@ -438714,7 +438720,6 @@
 0.0.0.0 lkjtdydert.deutsche-seniorenbetreuung.de
 0.0.0.0 lkkqmp.partners-finances.pt
 0.0.0.0 lkksdgme.homeratessaver.com
-0.0.0.0 lklfwu-inapps.appsflyersdk.com
 0.0.0.0 lkluoz.saraceniwines.com
 0.0.0.0 lklzo.demandflow.ai
 0.0.0.0 lkmaev.footway.ie

@@ -1,7 +1,7 @@
 # AdguardMobileSpyware
 #
 # Converted from https://cdn.jsdelivr.net/gh/AdguardTeam/AdguardFilters@master/SpywareFilter/sections/mobile.txt
-# Updated at Fri, 18 Dec 2026 10:28:21 UTC
+# Updated at Sat, 19 Dec 2026 09:58:06 UTC
 #
 
 0.0.0.0 4seeresults.com
@@ -464,6 +464,7 @@
 0.0.0.0 hb-af-us-central1.outfit7.com
 0.0.0.0 hb-failover-stpceyl2ua-uw.a.run.app
 0.0.0.0 hb-mob2.optiword.com
+0.0.0.0 hermes-api.learnings.ai
 0.0.0.0 hibiki-track.logica.bz
 0.0.0.0 hilton.data.adobedc.net
 0.0.0.0 hit.gemius.pl
@@ -519,7 +520,6 @@
 0.0.0.0 lg-release-tracking-8080.gcld-line.com
 0.0.0.0 line1-log.biligame.net
 0.0.0.0 live.ravelin.click
-0.0.0.0 lklfwu-inapps.appsflyersdk.com
 0.0.0.0 lng.xiaohongshu.com
 0.0.0.0 loadus.exelator.com
 0.0.0.0 log-collector.shopee

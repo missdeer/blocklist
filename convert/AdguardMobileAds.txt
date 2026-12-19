@@ -1,7 +1,7 @@
 # AdguardMobileAds
 #
 # Converted from https://cdn.jsdelivr.net/gh/AdguardTeam/FiltersRegistry@master/filters/filter_11_Mobile/filter.txt
-# Updated at Fri, 18 Dec 2026 10:28:21 UTC
+# Updated at Sat, 19 Dec 2026 09:58:06 UTC
 #
 
 0.0.0.0 023hysj.com
@@ -270,6 +270,7 @@
 0.0.0.0 api.bridgeoos.com
 0.0.0.0 api.brs.intl.miui.com
 0.0.0.0 api.cloudmobi.net
+0.0.0.0 api.fanzz.tech
 0.0.0.0 api.fusepowered.com
 0.0.0.0 api.haobird.site
 0.0.0.0 api.itpub.cloud
@@ -358,6 +359,7 @@
 0.0.0.0 blueduckredapple.com
 0.0.0.0 boostads.net
 0.0.0.0 brealtime.com
+0.0.0.0 bridge.beteen.tech
 0.0.0.0 brokerbabe.com
 0.0.0.0 bstgms4y.com
 0.0.0.0 bstream.channelcom.tech
@@ -601,6 +603,7 @@
 0.0.0.0 madnet.ru
 0.0.0.0 mads.amazon.com
 0.0.0.0 manage.com
+0.0.0.0 manartrol.online
 0.0.0.0 marketing.mangacopy.com
 0.0.0.0 maticooads.com
 0.0.0.0 matrix.dailyinnovation.biz
@@ -685,6 +688,8 @@
 0.0.0.0 novostimira.biz
 0.0.0.0 noxagile.duapp.com
 0.0.0.0 numbers.md
+0.0.0.0 nuyila-nvp.maraz.tech
+0.0.0.0 nvskydaro.run
 0.0.0.0 nycp-hlb.dvgtm.akadns.net
 0.0.0.0 ob.leap.app
 0.0.0.0 oclasrv.com
@@ -693,6 +698,7 @@
 0.0.0.0 offerwall-adnative.com
 0.0.0.0 ogads-pa.clients6.google.com
 0.0.0.0 onlineapi.youappi.com
+0.0.0.0 ontontors.com
 0.0.0.0 open.e.kuaishou.cn
 0.0.0.0 open.e.kuaishou.com
 0.0.0.0 open.isnssdk.com
@@ -719,6 +725,7 @@
 0.0.0.0 partnerad.l.doubleclick.net
 0.0.0.0 partnerearning.com
 0.0.0.0 pasta.esfile.duapps.com
+0.0.0.0 pavirobe.run
 0.0.0.0 pavoshare.com
 0.0.0.0 perf-events.cloud.unity3d.com
 0.0.0.0 pflexads.com
@@ -771,6 +778,7 @@
 0.0.0.0 rayjump.com
 0.0.0.0 redtram.com
 0.0.0.0 reqde.sooplive.com
+0.0.0.0 res.xmoky.tech
 0.0.0.0 restartad.com
 0.0.0.0 reward-api.csjplatform.com
 0.0.0.0 richlifeads.ru
@@ -817,6 +825,7 @@
 0.0.0.0 skadsdk.appsflyer.com
 0.0.0.0 skt-asum.com
 0.0.0.0 smilered.com
+0.0.0.0 sober.hely.tech
 0.0.0.0 socdm.com
 0.0.0.0 sonicsads.com
 0.0.0.0 sonobi.com

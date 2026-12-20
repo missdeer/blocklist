@@ -1,7 +1,7 @@
 # AdguardTracking
 #
 # Converted from https://cdn.jsdelivr.net/gh/AdguardTeam/FiltersRegistry@master/filters/filter_3_Spyware/filter.txt
-# Updated at Sat, 19 Dec 2026 09:58:08 UTC
+# Updated at Sun, 20 Dec 2026 10:01:12 UTC
 #
 
 0.0.0.0 0.avmarket.rs
@@ -30789,6 +30789,7 @@
 0.0.0.0 ape.pytch.co.uk
 0.0.0.0 apehg.foxandfallow.com.au
 0.0.0.0 apelih.rajapack.be
+0.0.0.0 apeorganics.com
 0.0.0.0 apetite.index.hr
 0.0.0.0 apetq.swaddelini.com
 0.0.0.0 apex.elitemeds.com
@@ -34545,6 +34546,7 @@
 0.0.0.0 best.saloonclo.com
 0.0.0.0 best.waqir.com
 0.0.0.0 bestboundary.com
+0.0.0.0 bestcaradvice.com
 0.0.0.0 bestchoice.citimarinestore.com
 0.0.0.0 bestclimbers.net
 0.0.0.0 bestcoffeemachine.net
@@ -35760,6 +35762,7 @@
 0.0.0.0 browndogmanor.com
 0.0.0.0 brownies.bobbyseamoss.com
 0.0.0.0 brownmouse.net
+0.0.0.0 browsecasts.com
 0.0.0.0 browser-fp.production.linktr.ee
 0.0.0.0 browser-intake-datadoghq.com
 0.0.0.0 browser-intake-datadoghq.eu
@@ -48400,6 +48403,7 @@
 0.0.0.0 darkartsyoga.com
 0.0.0.0 darki.sokolovelaw.com
 0.0.0.0 darklinear.net
+0.0.0.0 darkmeteor.com
 0.0.0.0 darngavel.com
 0.0.0.0 darnuid.netflix.com
 0.0.0.0 das.deepsnitch.ai
@@ -54858,6 +54862,7 @@
 0.0.0.0 detaillog-global-dual.coolccloud.com
 0.0.0.0 detaillog-global-dual.coolgcloud.com
 0.0.0.0 detaillog-global-dual.coolhcloud.com
+0.0.0.0 detailmgr.com
 0.0.0.0 detailroi.com
 0.0.0.0 details.pella.com
 0.0.0.0 detect.rayjump.com

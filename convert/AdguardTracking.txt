@@ -1,7 +1,7 @@
 # AdguardTracking
 #
 # Converted from https://cdn.jsdelivr.net/gh/AdguardTeam/FiltersRegistry@master/filters/filter_3_Spyware/filter.txt
-# Updated at Mon, 21 Dec 2026 11:41:46 UTC
+# Updated at Tue, 22 Dec 2026 11:22:08 UTC
 #
 
 0.0.0.0 0.avmarket.rs
@@ -35468,6 +35468,7 @@
 0.0.0.0 boelsl.lastijerasmagicas.com
 0.0.0.0 boewzj.meiji-jisho.com
 0.0.0.0 bogcig.blockofgear.com
+0.0.0.0 bogusreality.com
 0.0.0.0 bohee.med-gesund.de
 0.0.0.0 boil.toshibavarmepumper.no
 0.0.0.0 boiledegglabs.com
@@ -37343,6 +37344,7 @@
 0.0.0.0 cattlecommittee.com
 0.0.0.0 cauldronfest.com
 0.0.0.0 causecherry.com
+0.0.0.0 causeguru.com
 0.0.0.0 cautiouscherries.com
 0.0.0.0 cautiouscrate.com
 0.0.0.0 cautiouscredit.com
@@ -45271,6 +45273,7 @@
 0.0.0.0 collector.power.dk
 0.0.0.0 collector.power.fi
 0.0.0.0 collector.prod.expedia.com
+0.0.0.0 collector.pulse-internal-pre.schibsted.io
 0.0.0.0 collector.quizzop.com
 0.0.0.0 collector.reelevant.com
 0.0.0.0 collector.retailcrm.pro
@@ -54503,6 +54506,7 @@
 0.0.0.0 dc.reiseversicherung.de
 0.0.0.0 dc.repsol.com
 0.0.0.0 dc.repsol.es
+0.0.0.0 dc.schibsted.io
 0.0.0.0 dc.stenaline.co.uk
 0.0.0.0 dc.stenaline.com
 0.0.0.0 dc.stenaline.cz
@@ -55494,6 +55498,7 @@
 0.0.0.0 discovery.newspic.kr
 0.0.0.0 discreetfield.com
 0.0.0.0 discreetquarter.com
+0.0.0.0 discusfishinfo.com
 0.0.0.0 dismas.novusordowatch.org
 0.0.0.0 disney.net.mydays.de
 0.0.0.0 dispatcher.upmc.uc.cn
@@ -56920,6 +56925,7 @@
 0.0.0.0 e.gettyimages.pt
 0.0.0.0 e.guampdn.com
 0.0.0.0 e.heimat.style
+0.0.0.0 e.higgsfield.ai
 0.0.0.0 e.homeenergyatlas.com
 0.0.0.0 e.houses-for-sale.co.il
 0.0.0.0 e.incomestories.org
@@ -415653,6 +415659,7 @@
 0.0.0.0 exhibit.ubmamevents.com
 0.0.0.0 exhibition.edm.globalsources.com
 0.0.0.0 exhibitsneeze.com
+0.0.0.0 existholistic.com
 0.0.0.0 exitbee.com
 0.0.0.0 exitblocked.com
 0.0.0.0 exitmonitor.com
@@ -416849,6 +416856,7 @@
 0.0.0.0 finance.siemens-info.com
 0.0.0.0 finance.stockwire.de
 0.0.0.0 financefear.com
+0.0.0.0 financepunch.com
 0.0.0.0 financialeducation-info.uchicago.edu
 0.0.0.0 financialservices.nada.org
 0.0.0.0 financialservices.teranet.ca
@@ -417125,6 +417133,7 @@
 0.0.0.0 five.zesminakter.com
 0.0.0.0 five.zunezbd.com
 0.0.0.0 fivebigbooms.cashed.gg
+0.0.0.0 fivebits.net
 0.0.0.0 fiveplusthree.com
 0.0.0.0 fivesidedsquare.com
 0.0.0.0 fivlr.goodsolutions.tech
@@ -419163,6 +419172,7 @@
 0.0.0.0 g.zecplus.de
 0.0.0.0 g10498469755.co
 0.0.0.0 g1be.swisslife-direct.fr
+0.0.0.0 g4blin.ru
 0.0.0.0 g5hvff5.chatwerk.de
 0.0.0.0 g650.delcotimes.com
 0.0.0.0 g986.themorningsun.com
@@ -473733,6 +473743,7 @@
 0.0.0.0 rmcje.remedymeds.com
 0.0.0.0 rmdvca.belvilla.de
 0.0.0.0 rmdwf.franciskurkdjian.com
+0.0.0.0 rmetrics.ru
 0.0.0.0 rmfah.guudies.co
 0.0.0.0 rmffg.tadibrothers.com
 0.0.0.0 rmguf.joesjeans.com

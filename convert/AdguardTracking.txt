@@ -1,7 +1,7 @@
 # AdguardTracking
 #
 # Converted from https://cdn.jsdelivr.net/gh/AdguardTeam/FiltersRegistry@master/filters/filter_3_Spyware/filter.txt
-# Updated at Tue, 22 Dec 2026 11:22:08 UTC
+# Updated at Wed, 23 Dec 2026 11:21:52 UTC
 #
 
 0.0.0.0 0.avmarket.rs
@@ -33614,6 +33614,7 @@
 0.0.0.0 auto.boostpouchco.com
 0.0.0.0 auto.scissorsscotch.com
 0.0.0.0 autoaffiliatenetwork.com
+0.0.0.0 autoanew.com
 0.0.0.0 autoappearancetraining.com
 0.0.0.0 autoaudience.com
 0.0.0.0 autocarinsurance.eurasc.org
@@ -33622,6 +33623,7 @@
 0.0.0.0 autodiscover.admin.avadacom.com
 0.0.0.0 autodiscover.beta.avadacom.com
 0.0.0.0 autodiscover.shop.avadacom.com
+0.0.0.0 autoeffort.com
 0.0.0.0 autoid.com
 0.0.0.0 autoimmunity.thermo.com
 0.0.0.0 autoimmunity.thermofisher.com
@@ -33646,6 +33648,7 @@
 0.0.0.0 automotive-business.vodafone.com
 0.0.0.0 automotive.autodeskcommunications.com
 0.0.0.0 automotive.kangan.edu.au
+0.0.0.0 autoowns.com
 0.0.0.0 autotrack.studyquicks.com
 0.0.0.0 autspe.notino.hr
 0.0.0.0 auvto.venusetfleur.com
@@ -34152,6 +34155,7 @@
 0.0.0.0 bannerave.com
 0.0.0.0 banopz.superkancl.cz
 0.0.0.0 banstat.nadavi.net
+0.0.0.0 banyanweb.com
 0.0.0.0 baptisttop1000.com
 0.0.0.0 barbarousbase.com
 0.0.0.0 barbatm.barbanegocios.com.br
@@ -35239,6 +35243,7 @@
 0.0.0.0 blok.link
 0.0.0.0 bloom.dainely.com
 0.0.0.0 bloomsend.com
+0.0.0.0 bloomsfair.com
 0.0.0.0 blrag.georgiemane.com
 0.0.0.0 blrhel.veronicabeard.com
 0.0.0.0 bls.aarongolub.com
@@ -35534,6 +35539,7 @@
 0.0.0.0 boost.govertical.ch
 0.0.0.0 boost.klientboost.com
 0.0.0.0 boostbehavior.com
+0.0.0.0 boosterfunnel.com
 0.0.0.0 boosting.happycustomer.io
 0.0.0.0 boqjm.wyndhamhotels.com
 0.0.0.0 boqufs.2nn.jp
@@ -37548,7 +37554,6 @@
 0.0.0.0 cdn.defractal.com
 0.0.0.0 cdn.deviceinf.com
 0.0.0.0 cdn.dfsdk.com
-0.0.0.0 cdn.diginetica.net
 0.0.0.0 cdn.dminorschool.com
 0.0.0.0 cdn.dsspn.com
 0.0.0.0 cdn.dulceauroraa.com
@@ -37825,7 +37830,6 @@
 0.0.0.0 census-app.scorecardresearch.com
 0.0.0.0 center.click.s11.sfmc-osl.com
 0.0.0.0 center.io
-0.0.0.0 centinelanalytica.com
 0.0.0.0 centipede.davimug.com
 0.0.0.0 central.pontebacan.pe
 0.0.0.0 central.vanypets.com
@@ -44907,6 +44911,7 @@
 0.0.0.0 cognitivlabs.com
 0.0.0.0 cogxmr.travelplanet.pl
 0.0.0.0 cohbjtqd.parfium.bg
+0.0.0.0 cohesivemind.com
 0.0.0.0 cohfp.chairish.com
 0.0.0.0 cohorts.boardenhance.com
 0.0.0.0 coikujte.g-heat.com
@@ -45426,6 +45431,7 @@
 0.0.0.0 community.happycustomer.io
 0.0.0.0 community.onofficeom.com
 0.0.0.0 community.rottne.com
+0.0.0.0 commzen.com
 0.0.0.0 company-target.com
 0.0.0.0 comparereaction.com
 0.0.0.0 compass.createinspireteach.com
@@ -55782,6 +55788,7 @@
 0.0.0.0 dog.streameon.com
 0.0.0.0 dogcollarfavourbluff.com
 0.0.0.0 doggy.digitalninjas.com
+0.0.0.0 doghunter.net
 0.0.0.0 dogo.intel.cn
 0.0.0.0 dogo.intel.co.jp
 0.0.0.0 dogo.intel.co.kr
@@ -57878,6 +57885,7 @@
 0.0.0.0 education.greatbatch.com
 0.0.0.0 education.leads360.com
 0.0.0.0 education.velocify.com
+0.0.0.0 educationbyte.com
 0.0.0.0 educationcar.com
 0.0.0.0 eduynp.fcl-hid.com
 0.0.0.0 edvaor.estro.ua
@@ -417257,6 +417265,7 @@
 0.0.0.0 flacasp0.tranquilpinnacle.com
 0.0.0.0 flag.lab.amplitude.com
 0.0.0.0 flagcounter.com
+0.0.0.0 flagsflyforever.com
 0.0.0.0 flakyfeast.com
 0.0.0.0 flameuncle.com
 0.0.0.0 flamingo.abihome.de
@@ -452070,6 +452079,7 @@
 0.0.0.0 matomo.21stcenturyskills.eu
 0.0.0.0 matomo.22kf.com
 0.0.0.0 matomo.3dpcs.eu
+0.0.0.0 matomo.5element.by
 0.0.0.0 matomo.5sinnekaffee.de
 0.0.0.0 matomo.77bombaystreet.de
 0.0.0.0 matomo.7creative.eu
@@ -471449,6 +471459,7 @@
 0.0.0.0 px.dynamicyield.com
 0.0.0.0 px.gfycat.com
 0.0.0.0 px.mountain.com
+0.0.0.0 px.srvcs.tumblr.com
 0.0.0.0 px.staticfiles.at
 0.0.0.0 px.ucweb.com
 0.0.0.0 px.wpk.quark.cn
@@ -491291,6 +491302,7 @@
 0.0.0.0 snalytics.allyz.com
 0.0.0.0 snalytics.travel.allianz.com.au
 0.0.0.0 snalytics.travelinsurance.ca
+0.0.0.0 snap.licdn.com
 0.0.0.0 snap.vintagephotolab.com
 0.0.0.0 snapcapi.yallatoys.com
 0.0.0.0 snappyreport.com
@@ -492491,6 +492503,7 @@
 0.0.0.0 sqgvl.naoskingdom.com
 0.0.0.0 sqhlta.rockdenim.no
 0.0.0.0 sql.1897pentagram.com
+0.0.0.0 sqm.telemetry.microsoft.com
 0.0.0.0 sqmazf.workamajig.com
 0.0.0.0 sqmtbdof.cocunat.com
 0.0.0.0 sqolwzbx.almainvest.bg
@@ -515660,6 +515673,7 @@
 0.0.0.0 tepshared.tep.test.ajo.adobe.com
 0.0.0.0 tepwxt.bonescoffee.com
 0.0.0.0 teqeft.allegromedical.com
+0.0.0.0 ter-jrnl-na.vidaahub.com
 0.0.0.0 terabytemedia.com
 0.0.0.0 teraes.hgreg.com
 0.0.0.0 teralog.techhub.co.kr
@@ -521789,6 +521803,7 @@
 0.0.0.0 tracker-api.my.com
 0.0.0.0 tracker-beam.aktuality.sk
 0.0.0.0 tracker-dot-optimeeze.appspot.com
+0.0.0.0 tracker-ec-force.com
 0.0.0.0 tracker-proxy.getmimo.com
 0.0.0.0 tracker-rec.smart-bdash.com
 0.0.0.0 tracker-v4.gamedock.io
@@ -521954,6 +521969,7 @@
 0.0.0.0 tracking-service.glority.com
 0.0.0.0 tracking-sst.clicksafety.com
 0.0.0.0 tracking-uat.veritas.com
+0.0.0.0 tracking-vss.vidaahub.com
 0.0.0.0 tracking-widget.fillr.com
 0.0.0.0 tracking-www.yourtourguidetours.com
 0.0.0.0 tracking.10sionoaklawn.com

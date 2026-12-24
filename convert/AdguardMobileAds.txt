@@ -1,7 +1,7 @@
 # AdguardMobileAds
 #
 # Converted from https://cdn.jsdelivr.net/gh/AdguardTeam/FiltersRegistry@master/filters/filter_11_Mobile/filter.txt
-# Updated at Wed, 23 Dec 2026 11:21:51 UTC
+# Updated at Thu, 24 Dec 2026 11:21:51 UTC
 #
 
 0.0.0.0 023hysj.com
@@ -145,6 +145,7 @@
 0.0.0.0 ads-proxy-aka.prod.bo.canal.canalplustech.pro
 0.0.0.0 ads-resources.waze.com
 0.0.0.0 ads-router-noneu.truecaller.com
+0.0.0.0 ads-sams.roocdn.com
 0.0.0.0 ads-sdk.mattel163.com
 0.0.0.0 ads-sdk.nianticlabs.com
 0.0.0.0 ads-segment-profile-noneu.truecaller.com

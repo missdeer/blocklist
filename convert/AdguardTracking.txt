@@ -1,7 +1,7 @@
 # AdguardTracking
 #
 # Converted from https://cdn.jsdelivr.net/gh/AdguardTeam/FiltersRegistry@master/filters/filter_3_Spyware/filter.txt
-# Updated at Thu, 24 Dec 2026 11:21:51 UTC
+# Updated at Fri, 25 Dec 2026 11:27:19 UTC
 #
 
 0.0.0.0 0.avmarket.rs
@@ -48104,6 +48104,7 @@
 0.0.0.0 d276.ourmidland.com
 0.0.0.0 d28082025.entrelogik.com.br
 0.0.0.0 d2c-lp.mobilefirst.digital
+0.0.0.0 d2c.aws.amazon.com
 0.0.0.0 d2c.dr-wack.com
 0.0.0.0 d2c.ne.jp
 0.0.0.0 d2cli4kgl5uxre.cloudfront.net
@@ -418216,6 +418217,7 @@
 0.0.0.0 friendlyfold.com
 0.0.0.0 friendlylook.com
 0.0.0.0 frihcl.jothencosmetics.com
+0.0.0.0 friskyfever.com
 0.0.0.0 fritq.thatasset.com
 0.0.0.0 friwft.vox.pl
 0.0.0.0 frkdu.minibardelivery.com
@@ -418374,6 +418376,7 @@
 0.0.0.0 fujifilmdb.fujifilmdiosynth.com
 0.0.0.0 fulcvivy.bernies.store
 0.0.0.0 fulcvivy.trybernie.com
+0.0.0.0 fullpeek.com
 0.0.0.0 fullrestore.net
 0.0.0.0 fullstory.com
 0.0.0.0 fully.bregje.nl
@@ -418389,8 +418392,10 @@
 0.0.0.0 functionalfeather.com
 0.0.0.0 functions.raabkarcher.de
 0.0.0.0 fund.eloqua.org
+0.0.0.0 fundguidebook.com
 0.0.0.0 fundraising.centuryresources.com
 0.0.0.0 fundraising.vogelschutz-komitee.de
+0.0.0.0 fundsrevealed.com
 0.0.0.0 funil.webjasper.com.br
 0.0.0.0 funkpit.com
 0.0.0.0 funnel.olivegroveoundle.co.uk
@@ -418399,6 +418404,7 @@
 0.0.0.0 funneld.com
 0.0.0.0 funny.grupomontalvao.com.br
 0.0.0.0 funny.shopvalley.fr
+0.0.0.0 funnyhobby.com
 0.0.0.0 funoverbored.com
 0.0.0.0 funoverflow.com
 0.0.0.0 funsdata.com
@@ -419679,7 +419685,6 @@
 0.0.0.0 geoip.syracuse.com
 0.0.0.0 geoip.viamichelin.com
 0.0.0.0 geoplugin.net
-0.0.0.0 georiot.com
 0.0.0.0 geoservice.curse.com
 0.0.0.0 geosvc.globalmailer.com
 0.0.0.0 geotags.refinery89.com
@@ -446061,7 +446066,6 @@
 0.0.0.0 log.rmp.rakuten.co.jp
 0.0.0.0 log.rutube.ru
 0.0.0.0 log.scanqrcodedesign.live
-0.0.0.0 log.shortbread.analytics.console.aws.a2z.com
 0.0.0.0 log.shortbread.aws.dev
 0.0.0.0 log.shortbread.console.api.aws
 0.0.0.0 log.shufoo.net
@@ -450233,6 +450237,7 @@
 0.0.0.0 manilazoo.com
 0.0.0.0 maniteka.com
 0.0.0.0 manrm.greencompassglobal.com
+0.0.0.0 mansempire.com
 0.0.0.0 manufacturing.autodeskcommunications.com
 0.0.0.0 manus-analytics.com
 0.0.0.0 manydiamonds.com
@@ -462049,6 +462054,7 @@
 0.0.0.0 next.nextdoorbaby.com
 0.0.0.0 nextclick.pl
 0.0.0.0 nextcloud.townsquaremedia.info
+0.0.0.0 nextfemale.com
 0.0.0.0 nextjscms-sgtm-staging.1800gotjunk.com
 0.0.0.0 nextjscms-sgtm.1800gotjunk.com
 0.0.0.0 nextsmarty.com
@@ -464903,6 +464909,7 @@
 0.0.0.0 pa.alyverx.com
 0.0.0.0 pa.belantis.de
 0.0.0.0 pa.bellewaerde.be
+0.0.0.0 pa.cdn.uis.awsstatic.com
 0.0.0.0 pa.centrefrance.com
 0.0.0.0 pa.centrefrance.com.cdn.cloudflare.net
 0.0.0.0 pa.cfelicio.com
@@ -470115,6 +470122,7 @@
 0.0.0.0 pos.baidu.com
 0.0.0.0 posgrados-unisabana-edu-co-1207474081.p04.elqsandbox.com
 0.0.0.0 posgrados.unisabana.edu.co
+0.0.0.0 poshtubs.com
 0.0.0.0 positional-bucket.com
 0.0.0.0 positional.ai
 0.0.0.0 positiva.limpacrm.com.br
@@ -474009,6 +474017,7 @@
 0.0.0.0 rota.joaoescalante.com.br
 0.0.0.0 roterfaden.naehmaschinen.com
 0.0.0.0 roterfaden.naehwelt-flach.de
+0.0.0.0 rotproof.com
 0.0.0.0 rottenray.com
 0.0.0.0 rotunda.ncsl.org
 0.0.0.0 roupas.leveeconfortavel.com.br
@@ -485423,6 +485432,7 @@
 0.0.0.0 shops.lids.ca
 0.0.0.0 shopserver.glamourladyshop.com
 0.0.0.0 shopserver.prfernandobranco.com
+0.0.0.0 shortbread.analytics.console.aws.a2z.com
 0.0.0.0 shortener.np6.com
 0.0.0.0 shovon.zelonii.com
 0.0.0.0 show.afrobeatstotheworld.com
@@ -485432,6 +485442,7 @@
 0.0.0.0 show.gruppedrei.com
 0.0.0.0 show.kbb.co.uk
 0.0.0.0 show.tissueworld.com
+0.0.0.0 showntour.com
 0.0.0.0 shows.anticipate-event.com
 0.0.0.0 shows.anticipate-london.com
 0.0.0.0 showsteel.com
@@ -511951,6 +511962,7 @@
 0.0.0.0 summary.bookoffonline.co.jp
 0.0.0.0 summer.meblemakarowski.pl
 0.0.0.0 summerobject.com
+0.0.0.0 summerroofer.com
 0.0.0.0 summit.edm.globalsources.com
 0.0.0.0 summit.ubm-licensing.com
 0.0.0.0 sumo.floot.com
@@ -531993,6 +532005,7 @@
 0.0.0.0 voicefive.com
 0.0.0.0 voicepins.com
 0.0.0.0 voicewinds.com
+0.0.0.0 voidcolor.com
 0.0.0.0 voidgoo.com
 0.0.0.0 voip.verwin.com
 0.0.0.0 voip750101.pg6.sip.1897pentagram.com

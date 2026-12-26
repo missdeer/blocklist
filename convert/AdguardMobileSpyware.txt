@@ -1,7 +1,7 @@
 # AdguardMobileSpyware
 #
 # Converted from https://cdn.jsdelivr.net/gh/AdguardTeam/AdguardFilters@master/SpywareFilter/sections/mobile.txt
-# Updated at Fri, 25 Dec 2026 11:27:18 UTC
+# Updated at Sat, 26 Dec 2026 10:54:46 UTC
 #
 
 0.0.0.0 4seeresults.com
@@ -644,6 +644,7 @@
 0.0.0.0 logz.tekiusa.com
 0.0.0.0 lw-c-log.lastwarapp.com
 0.0.0.0 lw-c-log.lastwarapp.net
+0.0.0.0 m-tag.tver.jp
 0.0.0.0 m.vpadn.com
 0.0.0.0 mab-mob2.websearchapp.com
 0.0.0.0 matk.temu.com

@@ -1,7 +1,7 @@
 # AdguardMobileAds
 #
 # Converted from https://cdn.jsdelivr.net/gh/AdguardTeam/FiltersRegistry@master/filters/filter_11_Mobile/filter.txt
-# Updated at Tue, 29 Dec 2026 12:19:01 UTC
+# Updated at Wed, 30 Dec 2026 11:45:40 UTC
 #
 
 0.0.0.0 023hysj.com
@@ -241,6 +241,7 @@
 0.0.0.0 adx-os.bridgeoos.com
 0.0.0.0 adx-sg-req.bridgeoos.com
 0.0.0.0 adx-tk.rayjump.com
+0.0.0.0 adx.frumdle.com
 0.0.0.0 adxcorp.kr
 0.0.0.0 adz.mobi
 0.0.0.0 adzerk.net
@@ -804,6 +805,7 @@
 0.0.0.0 rtapi.abbi.io
 0.0.0.0 rtb.appbid.com
 0.0.0.0 rtb.nefta.app
+0.0.0.0 rtbai.com
 0.0.0.0 rtblab.net
 0.0.0.0 rugfrfji.win
 0.0.0.0 s-adx.op-mobile.opera.com
@@ -855,6 +857,8 @@
 0.0.0.0 ssp-ad.momento.dev
 0.0.0.0 ssp.mediation.trnox.com
 0.0.0.0 ssp.otm-r.com
+0.0.0.0 ssp.taxsdk.com
+0.0.0.0 ssp.taxsdkgo.com
 0.0.0.0 sspapi-prd.samsungrs.com
 0.0.0.0 stamye.tech
 0.0.0.0 startappservice.com
@@ -888,6 +892,7 @@
 0.0.0.0 tapstat.ru
 0.0.0.0 tapulsads.ru
 0.0.0.0 targetspot.com
+0.0.0.0 taxssp.com
 0.0.0.0 tbiwtech.com
 0.0.0.0 tc.qzwxrtyk.com
 0.0.0.0 tccbanner.com

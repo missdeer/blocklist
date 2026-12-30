@@ -1,7 +1,7 @@
 # AdguardMobileSpyware
 #
 # Converted from https://cdn.jsdelivr.net/gh/AdguardTeam/AdguardFilters@master/SpywareFilter/sections/mobile.txt
-# Updated at Tue, 29 Dec 2026 12:19:01 UTC
+# Updated at Wed, 30 Dec 2026 11:45:40 UTC
 #
 
 0.0.0.0 4seeresults.com
@@ -379,6 +379,7 @@
 0.0.0.0 event.karrotmarket.com
 0.0.0.0 event.meloshort.com
 0.0.0.0 event.mwm-bs.com
+0.0.0.0 event.ssp.taxssp.com
 0.0.0.0 event.togothermany.com
 0.0.0.0 eventcollectorv2-1131000179.us-east-1.elb.amazonaws.com
 0.0.0.0 eventgw.twilio.com

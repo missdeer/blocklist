@@ -1,7 +1,7 @@
 # AdguardTracking
 #
 # Converted from https://cdn.jsdelivr.net/gh/AdguardTeam/FiltersRegistry@master/filters/filter_3_Spyware/filter.txt
-# Updated at Thu, 31 Dec 2026 12:08:10 UTC
+# Updated at Fri, 01 Jan 2027 12:37:02 UTC
 #
 
 0.0.0.0 0.avmarket.rs
@@ -30724,6 +30724,7 @@
 0.0.0.0 apex.elitemeds.com
 0.0.0.0 apex.thesmiledesigners.co.uk
 0.0.0.0 apexstats.com
+0.0.0.0 apextheme.com
 0.0.0.0 apextwo.com
 0.0.0.0 aphgug.jdsports.com.sg
 0.0.0.0 aphid.nihilnegativum.com
@@ -35376,6 +35377,7 @@
 0.0.0.0 boringpirate.com
 0.0.0.0 bosrs.avenue.com
 0.0.0.0 boss-www.com
+0.0.0.0 botanicalray.com
 0.0.0.0 botfaqtor.ru
 0.0.0.0 botradar.tech
 0.0.0.0 botscanner.com
@@ -35535,6 +35537,7 @@
 0.0.0.0 brew.wacaco.com
 0.0.0.0 brewing.drinknewbrew.com
 0.0.0.0 brewthing.com
+0.0.0.0 brewtropic.com
 0.0.0.0 brgrwd.dansko.com
 0.0.0.0 brhwsg.makingnew.co.kr
 0.0.0.0 brhxtc.dxl.com
@@ -55272,6 +55275,7 @@
 0.0.0.0 dm.danessamyricksbeauty.eu
 0.0.0.0 dm.pstatp.com
 0.0.0.0 dm.slim01.jp
+0.0.0.0 dm.slim02.jp
 0.0.0.0 dm.smasfleet.jp
 0.0.0.0 dm.smfl.jp
 0.0.0.0 dm.syntelli.com
@@ -62083,7 +62087,6 @@
 0.0.0.0 formulaire.lecnfpt.fr
 0.0.0.0 foroid3.click.s11.sfmc-osl.com
 0.0.0.0 fortbeach.com
-0.0.0.0 forter.com
 0.0.0.0 forthsocial.com
 0.0.0.0 fortnitechat.site
 0.0.0.0 fortunatemark.com
@@ -94515,6 +94518,7 @@
 0.0.0.0 matrk.rockymountainpower.net
 0.0.0.0 mats.medivise.de
 0.0.0.0 matsubun.matsubun.com
+0.0.0.0 matt.mercadolibre.com.mx
 0.0.0.0 matters.kuiper-koekange.nl
 0.0.0.0 matytt.tone.ne.jp
 0.0.0.0 mauiv.innisfree.com
@@ -95303,6 +95307,11 @@
 0.0.0.0 meklo.kartina.tv
 0.0.0.0 meklo.kd-ueberdachung.de
 0.0.0.0 meklo.reis-alusysteme.de
+0.0.0.0 melidata.mercadolibre.com
+0.0.0.0 melidata.mercadopago.com
+0.0.0.0 melidata.mercadopago.com.mx
+0.0.0.0 melidata.mercadoshops.com.mx
+0.0.0.0 melidata.metroscubicos.com.mx
 0.0.0.0 mellow.tel
 0.0.0.0 mellowhush.com
 0.0.0.0 mellowtel.com
@@ -100021,6 +100030,7 @@
 0.0.0.0 mssdk.capcutapi.us
 0.0.0.0 mssdk.tiktokw.us
 0.0.0.0 mssdk16-normal-us-ttp.capcutapi.us
+0.0.0.0 mssevents.mercadolibre.com.mx
 0.0.0.0 mst.physiotherapie-mobili.de
 0.0.0.0 mst.rnd.de
 0.0.0.0 mstat.acestream.net
@@ -116472,6 +116482,7 @@
 0.0.0.0 sedweba.carglass.fr
 0.0.0.0 see.dinhda-karsterlyrock.com
 0.0.0.0 see.wasteorshare.com
+0.0.0.0 seecoderun.com
 0.0.0.0 seedscissors.com
 0.0.0.0 seedtag.com
 0.0.0.0 seedv.juiceplus.com
@@ -150766,6 +150777,7 @@
 0.0.0.0 svc.pharmamarket.fr
 0.0.0.0 svc.pharmamarket.nl
 0.0.0.0 svc.potiongang.fr
+0.0.0.0 svc.trueprofit.io
 0.0.0.0 svc7.santejoias.com.br
 0.0.0.0 svclu.fitnus.com
 0.0.0.0 svd.institutopedroruiz.com.br
@@ -162153,7 +162165,6 @@
 0.0.0.0 truehits1.gits.net.th
 0.0.0.0 truehits3.gits.net.th
 0.0.0.0 truejasmine.com
-0.0.0.0 trueprofit.io
 0.0.0.0 trueroas.io
 0.0.0.0 truescuba.com
 0.0.0.0 trueselfkeys.com

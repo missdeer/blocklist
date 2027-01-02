@@ -1,7 +1,7 @@
 # AdguardTracking
 #
 # Converted from https://cdn.jsdelivr.net/gh/AdguardTeam/FiltersRegistry@master/filters/filter_3_Spyware/filter.txt
-# Updated at Fri, 01 Jan 2027 12:37:02 UTC
+# Updated at Sat, 02 Jan 2027 11:18:04 UTC
 #
 
 0.0.0.0 0.avmarket.rs
@@ -34871,6 +34871,7 @@
 0.0.0.0 bin.richmanssport.com
 0.0.0.0 binarycrest.com
 0.0.0.0 binarykite.com
+0.0.0.0 binaryshine.com
 0.0.0.0 binghamton.townsquaremedia.info
 0.0.0.0 binqn.personalcreations.com
 0.0.0.0 binspiredtees.com
@@ -36192,6 +36193,7 @@
 0.0.0.0 cambam.wilsondiamonds.com
 0.0.0.0 camel.gastro-plan.app
 0.0.0.0 camel.warvik.no
+0.0.0.0 camelean.com
 0.0.0.0 camelsfestival.com
 0.0.0.0 camelspark.com
 0.0.0.0 camp.camping.se
@@ -44115,6 +44117,7 @@
 0.0.0.0 cluster-piwik.locaweb.com.br
 0.0.0.0 cluster.criare.realizaambientes.com.br
 0.0.0.0 cluster.gralhaimoveis.com.br
+0.0.0.0 clustershy.com
 0.0.0.0 clustrmaps.com
 0.0.0.0 clutchcourses.com
 0.0.0.0 clvawo.lapinkids.com
@@ -45733,6 +45736,7 @@
 0.0.0.0 course.course.bebshapath.com
 0.0.0.0 course.prothomschool.com
 0.0.0.0 course.taasitacademy.com
+0.0.0.0 coursecolors.com
 0.0.0.0 courses.londonfs.com
 0.0.0.0 couve.oiaki.com
 0.0.0.0 covatic.io
@@ -55137,6 +55141,7 @@
 0.0.0.0 discovery-script.newspic.kr
 0.0.0.0 discovery.newspic.kr
 0.0.0.0 discreetfield.com
+0.0.0.0 discreetmath.com
 0.0.0.0 discreetquarter.com
 0.0.0.0 discusfishinfo.com
 0.0.0.0 dismas.novusordowatch.org
@@ -60750,6 +60755,7 @@
 0.0.0.0 fahmta.xcweather.co.uk
 0.0.0.0 faibl.org
 0.0.0.0 fail.adr.ec
+0.0.0.0 faileveryday.com
 0.0.0.0 fairanalytics.de
 0.0.0.0 fairfaxmedia.sharedcount.com
 0.0.0.0 fairfeeling.com
@@ -61736,6 +61742,7 @@
 0.0.0.0 flashtexting.com
 0.0.0.0 flask.us.nextdoor.com
 0.0.0.0 flatpebble.com
+0.0.0.0 flauntsocial.com
 0.0.0.0 flavg.drinkfreespirits.com
 0.0.0.0 flavorlytics.7flavor.com
 0.0.0.0 flcirh.kuvings.jp
@@ -62116,6 +62123,7 @@
 0.0.0.0 fox.4fox.pl
 0.0.0.0 fox.visionaudiovisual.com
 0.0.0.0 foxlagoon.com
+0.0.0.0 foxstacks.net
 0.0.0.0 foxtinfo.foxt.com
 0.0.0.0 foysal.desishad.com
 0.0.0.0 fp-it.fengkongcloud.com
@@ -62578,6 +62586,7 @@
 0.0.0.0 frog.yuanfudao.com
 0.0.0.0 frogator.com
 0.0.0.0 fromhttptohttps.atea.fi
+0.0.0.0 fromscratchmag.com
 0.0.0.0 front.optimonk.com
 0.0.0.0 frontend-logger.flippback.com
 0.0.0.0 frontier.capcutw.us
@@ -62726,6 +62735,7 @@
 0.0.0.0 fun.financeadvisors.com
 0.0.0.0 fun.relationshipone.com
 0.0.0.0 fun.tinnedfishclub.com
+0.0.0.0 funbabyshower.com
 0.0.0.0 functionalcrown.com
 0.0.0.0 functionalfeather.com
 0.0.0.0 functions.raabkarcher.de
@@ -63941,6 +63951,7 @@
 0.0.0.0 gkxkvp.tumi.co.jp
 0.0.0.0 gl-product-analytics.com
 0.0.0.0 gl.jimahegn.dk
+0.0.0.0 gladiatordab.com
 0.0.0.0 gladysway.com
 0.0.0.0 glamhawk.com
 0.0.0.0 glamipixel.com
@@ -72021,6 +72032,7 @@
 0.0.0.0 hauzdj.quellogiusto.it
 0.0.0.0 haval.admc-me.com
 0.0.0.0 haveamint.com
+0.0.0.0 haverooms.com
 0.0.0.0 havjz.accessorize.com
 0.0.0.0 hawk.makroskop.eu
 0.0.0.0 haxddr.crocieraonline.com
@@ -73067,6 +73079,7 @@
 0.0.0.0 hotrank.com.tw
 0.0.0.0 houseahoy.com
 0.0.0.0 houseandgarden.e.aremedia.com.au
+0.0.0.0 houseinto.com
 0.0.0.0 housewheels.com
 0.0.0.0 houston-content.cresa.com
 0.0.0.0 houston.advgo.net
@@ -76062,6 +76075,7 @@
 0.0.0.0 installtracker.unityads.unity3d.com
 0.0.0.0 instana.io
 0.0.0.0 instapagemetrics.com
+0.0.0.0 instassociate.com
 0.0.0.0 instore.biz
 0.0.0.0 insulatech.com
 0.0.0.0 insurance.alliant.com
@@ -77914,6 +77928,7 @@
 0.0.0.0 keyade.ooreka.fr
 0.0.0.0 keyade.uniqlo.com
 0.0.0.0 keycloak.rottne.com
+0.0.0.0 keyclubs.com
 0.0.0.0 keydbc.fabgetaways.com
 0.0.0.0 keymetric.net
 0.0.0.0 keymono.net
@@ -90396,6 +90411,7 @@
 0.0.0.0 mango.trade-meister.com
 0.0.0.0 mango.tripmap.lt
 0.0.0.0 mango.vitameenat.com
+0.0.0.0 mangopinion.com
 0.0.0.0 manilazoo.com
 0.0.0.0 maniteka.com
 0.0.0.0 manrm.greencompassglobal.com
@@ -109375,6 +109391,7 @@
 0.0.0.0 poisedpig.com
 0.0.0.0 poisonoussnakes.com
 0.0.0.0 pok.alldent-karriere.de
+0.0.0.0 poketrials.com
 0.0.0.0 pokrc.hotelcollection.ca
 0.0.0.0 pol3.cheque-domicile.fr
 0.0.0.0 polaranalytics.com
@@ -112024,6 +112041,7 @@
 0.0.0.0 recipediner.com
 0.0.0.0 recipepile.net
 0.0.0.0 recipepin.com
+0.0.0.0 recklesscoffee.com
 0.0.0.0 recml.simplynootropics.com
 0.0.0.0 reco.target2sell.com
 0.0.0.0 reconditeprison.com
@@ -113715,6 +113733,7 @@
 0.0.0.0 rup5.destinia.ru
 0.0.0.0 ruqztnua.datthu.vn
 0.0.0.0 ruralrobin.com
+0.0.0.0 rushkit.net
 0.0.0.0 ruspu.getmyblend.com
 0.0.0.0 rusticfrench.com
 0.0.0.0 rusticprice.com
@@ -113858,6 +113877,7 @@
 0.0.0.0 rzyucr.triphunters.co.uk
 0.0.0.0 s-adobe.wacoal.jp
 0.0.0.0 s-adobeanalytics.vice.com
+0.0.0.0 s-cdn.anthropic.com
 0.0.0.0 s-data-home360.home360.lt
 0.0.0.0 s-ia.informatoreagrario.it
 0.0.0.0 s-omniture.yell.com
@@ -125144,6 +125164,7 @@
 0.0.0.0 smartctr.com
 0.0.0.0 smarterhq.io
 0.0.0.0 smarterremarketer.net
+0.0.0.0 smartlifecafe.com
 0.0.0.0 smartlify.com
 0.0.0.0 smartlook.com
 0.0.0.0 smartnews-ads.com
@@ -130933,6 +130954,7 @@
 0.0.0.0 specialscissors.com
 0.0.0.0 specialstat.com
 0.0.0.0 specialtypin.com
+0.0.0.0 specialyeti.com
 0.0.0.0 speciesjewelry.com
 0.0.0.0 specola.coertini.com
 0.0.0.0 spectacularstamp.com
@@ -168477,6 +168499,7 @@
 0.0.0.0 visits.iloveuobgold.com
 0.0.0.0 visits.lt
 0.0.0.0 visitstreamer.com
+0.0.0.0 visitthefix.com
 0.0.0.0 visor.sberbank.ru
 0.0.0.0 visor.sbrf.ru
 0.0.0.0 vistacool.net

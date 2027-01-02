@@ -1,7 +1,7 @@
 # EasyPrivacy3rdParty
 #
 # Converted from https://cdn.jsdelivr.net/gh/easylist/easylist@master/easyprivacy/easyprivacy_thirdparty.txt
-# Updated at Fri, 01 Jan 2027 12:37:03 UTC
+# Updated at Sat, 02 Jan 2027 11:18:04 UTC
 #
 
 0.0.0.0 100widgets.com
@@ -562,6 +562,7 @@
 0.0.0.0 d2oh4tlt9mrke9.cloudfront.net
 0.0.0.0 d2pozfvrp52dk4.cloudfront.net
 0.0.0.0 d2pt12ct4kmq21.cloudfront.net
+0.0.0.0 d2q7q67367cbre.cloudfront.net
 0.0.0.0 d2r1yp2w7bby2u.cloudfront.net
 0.0.0.0 d2rnkf2kqy5m6h.cloudfront.net
 0.0.0.0 d2t77mnxyo7adj.cloudfront.net
@@ -1217,6 +1218,7 @@
 0.0.0.0 processor.asccommunications.com
 0.0.0.0 prod.ew.srp.navigacloud.com
 0.0.0.0 prod.fennec.atp.fox
+0.0.0.0 prod.pyxis.atp.fox
 0.0.0.0 prod.tahoe-analytics.publishers.advertising.a2z.com
 0.0.0.0 propsid.b-cdn.net
 0.0.0.0 proxy.dzeio.com
@@ -1462,6 +1464,7 @@
 0.0.0.0 stg-data-collector.playbuzz.com
 0.0.0.0 stormgate.production.raptive.com
 0.0.0.0 stream-log.dditscdn.com
+0.0.0.0 stream.sociofyme.com
 0.0.0.0 streams.cablecar.sph.com.sg
 0.0.0.0 sts.eccmp.com
 0.0.0.0 sunlightmetrics.b-cdn.net
